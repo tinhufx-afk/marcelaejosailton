@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Copiar Texto</title>
+  <script>
+    window.onload = function() {
+      navigator.clipboard.writeText("josailtonfeitosa@yahoo.com.br")
+        .then(() => {
+          alert("josailtonfeitosa@yahoo.com.br");
+          // Opcional: fechar a aba automaticamente
+          // window.close();
+        })
+        .catch(err => {
+          alert("Não foi possível copiar: " + err);
+        });
+    };
+  </script>
+</head>
+<body>
+</body>
+</html>
